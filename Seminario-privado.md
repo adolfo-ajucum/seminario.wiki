@@ -1,19 +1,6 @@
 # Subasta de vehículos por Internet
 
-## Title
-
-### Place 1
-
-Hello, this is some text to fill in this, [here](#place-2), is a link to the second place.
-
-### Place 2
-
-Place one has the fun times of linking here, but I can also link back [here](#place-1).
-
-### Place's 3: other example
-
-Place one has the fun times of linking here, but I can also link back [here](#places-3-other-example).
-
+Puntos a evaluar, [aquí](#puntos-a-evaluar).
 
 La empresa Venta de Autos S.A, ha considerado expandir sus operaciones de ventas, la
 cual tiene como objetivo realizar ventas de vehículos por internet a través de unas subastas
@@ -71,6 +58,8 @@ y notas de débito y crédito).
 La entrega o envió del vehículo al cliente no se considera dentro del proceso, únicamente
 las ofertas a través de proveedores y las ventas donde se determina la utilidad de la
 transacción por cada vehículo.
+
+### Puntos a evaluar
 
 **Puntos a consideraciones a evaluar**
 1.  Análisis de sistemas (con UML).
